@@ -1,5 +1,8 @@
 # Rayman PS1 Decompilation
 
+> [!NOTE]
+> This project does not accept any AI contributions and will remain fully human-made
+
 This is a WIP matching decompilation of [the PlayStation version of Rayman 1](http://redump.org/disc/8326/) created by [fuerchter](https://github.com/fuerchter). It uses the symbols from the Android version of [Rayman Classic](https://raymanpc.com/wiki/en/Rayman_Classic) and [Rayman 30th Anniversary Edition](https://raymanpc.com/wiki/en/Rayman_30th_Anniversary_Edition) where possible, with custom names being prefixed with `PS1_`. This repo does not come with any of the game's assets.
 
 ## Build instructions for ubuntu (24.04.1 LTS) and WSL with splat:
